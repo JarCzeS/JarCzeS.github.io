@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Word Connect Fight by JarCzeS. A local multiplayer word game for Android, in Polish and English.">
+  <title>Word Connect Fight | JarCzeS</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101b19; color: #f4f3e8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 32px 20px; }
+    main { width: min(100%, 740px); }
+    .brand { letter-spacing: .15em; text-transform: uppercase; color: #b7c9bb; font-size: .8rem; }
+    .card { margin: 28px 0; padding: clamp(24px, 6vw, 56px); border: 1px solid #415c4d; border-radius: 24px; background: #1b3028; }
+    .tag { color: #f2ca76; font-size: .85rem; }
+    h1 { font-size: clamp(2.4rem, 8vw, 4.6rem); line-height: 1.04; letter-spacing: -.045em; margin: 20px 0; }
+    p { line-height: 1.7; }
+    .intro { color: #d1ddd3; font-size: 1.1rem; max-width: 52ch; }
+    .features { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 32px; }
+    .features span { border: 1px solid #58705e; border-radius: 30px; padding: 6px 12px; font-size: .85rem; }
+    a { color: #f2ca76; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #f2ca76; outline-offset: 6px; }
+    .download { display: inline-block; padding: 14px 22px; border-radius: 12px; background: #f2ca76; color: #18261e; font-weight: 700; text-decoration: none; }
+    .polish { margin-top: 36px; padding-top: 22px; border-top: 1px solid #415c4d; color: #d1ddd3; }
+    footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: .9rem; color: #b7c9bb; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">JarCzeS · Android games</div>
+    <section class="card" aria-labelledby="game-title">
+      <div class="tag">One phone. A shared word challenge.</div>
+      <h1 id="game-title">Word<br>Connect Fight</h1>
+      <p class="intro">Set a secret word, pass the phone and connect the shuffled letters before time runs out. Take turns, follow the hints and compete for points.</p>
+      <div class="features"><span>2–8 players</span><span>Polish &amp; English</span><span>Local multiplayer</span></div>
+      <a class="download" href="https://play.google.com/store/apps/details?id=com.wordconnectfight.app">Get it on Google Play</a>
+      <p class="polish" lang="pl">Gra słowna dla 2–8 osób na jednym telefonie. Wpisz hasło, przekaż telefon i połącz litery, zanim skończy się czas. Graj po polsku lub angielsku.</p>
+    </section>
+    <footer>
+      <span>Word Connect Fight · JarCzeS</span>
+      <a href="https://sites.google.com/view/politykaprywatnociwordconnectf">Privacy policy / Polityka prywatności</a>
+    </footer>
+  </main>
+</body>
+</html>
